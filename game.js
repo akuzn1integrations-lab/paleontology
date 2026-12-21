@@ -55,7 +55,7 @@ function paint(){
  const c=document.getElementById('terrain');if(!c||!s.trip)return;
  const t=s.trip,p=sites[t.site],ctx=c.getContext('2d'),rnd=(()=>{let seed=t.seed;return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}})();
  const w=c.width,h=c.height,z=t.zoom||1;
- ctx.save();ctx.clearRect(0,0,w,h);ctx.translate(w/2,h/2);ctx.scale(z,z);ctx.translate(-w/2,-h/2);
+ ctx.save();ctx.clearRect(0,0,w,h);ctx.translate(w/2,h/2);ctx.scale(z,z);const focus=t.spots[t.selected];const cx=focus&&focus.status===1?Math.max(w/(2*z),Math.min(w-w/(2*z),focus.x*w/100)):w/2,cy=focus&&focus.status===1?Math.max(h/(2*z),Math.min(h-h/(2*z),focus.y*h/100)):h/2;ctx.translate(-cx,-cy);
  let sky=ctx.createLinearGradient(0,0,0,160);sky.addColorStop(0,'#789ba5');sky.addColorStop(1,'#d8d0b4');ctx.fillStyle=sky;ctx.fillRect(0,0,w,h);
  ctx.fillStyle='#8d9972';ctx.beginPath();ctx.moveTo(0,110);for(let x=0;x<=w;x+=30)ctx.lineTo(x,66+rnd()*36);ctx.lineTo(w,h);ctx.lineTo(0,h);ctx.fill();
  const pal=p.terrain==='chalk'?['#d7d0b7','#b9b49e','#e0d8bd','#a59e88']:p.terrain==='clay'?['#847e6c','#a29b87','#777465','#b2a38a']:['#bd9d69','#d0b583','#9b8057','#c6ab7e'];
@@ -66,10 +66,10 @@ function paint(){
  t.spots.forEach(q=>{if(q.status===2)return;const x=q.x*w/100,y=q.y*h/100;ctx.save();ctx.translate(x,y);ctx.rotate(.35);ctx.strokeStyle=q.status===1?'#d1ba87':'#504e42';ctx.lineWidth=q.status===1?3:2.5;ctx.globalAlpha=q.status===1?1:.75;let shape=q.type<0?'rock':fossils[q.type][5];
  if(q.type<0){ctx.beginPath();ctx.moveTo(-12,4);ctx.lineTo(-4,-6);ctx.lineTo(14,-1);ctx.lineTo(4,9);ctx.stroke()}
  else{
- const layer=document.createElement('canvas');layer.width=64;layer.height=64;const lc=layer.getContext('2d');lc.translate(32,32);specimenDraw(lc,shape);
- lc.globalCompositeOperation='destination-in';lc.fillStyle='#fff';lc.beginPath();lc.arc(-8,-5,7,0,7);lc.fill();
- // Reveal only the original exposed tip and the individual cleaned cells.
- if(q.status===1){lc.globalCompositeOperation='source-over';lc.clearRect(-32,-32,64,64);specimenDraw(lc,shape);lc.globalCompositeOperation='destination-in';lc.beginPath();lc.arc(-8,-5,7,0,7);for(const key of (q.cleaned||[])){const [ix,iy]=key.split(',').map(Number);lc.rect(ix*8-28,iy*8-28,8,8)}lc.fill()}
+ const layer=document.createElement('canvas');layer.width=64;layer.height=64;const lc=layer.getContext('2d');lc.translate(32,32);
+ lc.beginPath();lc.arc(-8,-5,7,0,Math.PI*2);lc.closePath();
+ if(q.status===1){for(const key of (q.cleaned||[])){const [ix,iy]=key.split(',').map(Number);lc.rect(ix*8-28,iy*8-28,8,8)}}
+ lc.clip();specimenDraw(lc,shape);
  ctx.globalAlpha=q.status===1?1:.85;ctx.drawImage(layer,-32,-32);
  if(q.status===1){ctx.globalAlpha=.7;ctx.strokeStyle='#efcf84';ctx.setLineDash([3,5]);ctx.beginPath();ctx.arc(0,0,29,0,7);ctx.stroke();ctx.setLineDash([])}
  }
@@ -79,7 +79,7 @@ function paint(){
 function surveyPoint(e){
  const c=document.getElementById('terrain'),t=s.trip;if(!c||!t)return;
  const rect=c.getBoundingClientRect(),z=t.zoom||1,px=(e.clientX-rect.left)*720/rect.width,py=(e.clientY-rect.top)*390/rect.height;
- const x=(px-360)/z+360,y=(py-195)/z+195;
+ const focus=t.spots[t.selected],cx=focus&&focus.status===1?Math.max(360/z,Math.min(720-360/z,focus.x*7.2)):360,cy=focus&&focus.status===1?Math.max(195/z,Math.min(390-195/z,focus.y*3.9)):195;const x=(px-360)/z+cx,y=(py-195)/z+cy;
  if(t.mode==='clean'){
  const q=t.spots[t.selected];if(!q||q.status!==1)return;
  const dist=Math.hypot(q.x*7.2-x,q.y*3.9-y);
