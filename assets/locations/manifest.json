@@ -2,31 +2,49 @@
   "dubki": {
     "landscape": "assets/locations/dubki/landscape.webp",
     "outcrop": "assets/locations/dubki/outcrop.webp",
-    "surface": "assets/locations/dubki/surface.webp"
+    "surface": "assets/locations/dubki/surface.webp",
+    "landscapePng": "assets/locations/dubki/landscape.png",
+    "outcropPng": "assets/locations/dubki/outcrop.png",
+    "surfacePng": "assets/locations/dubki/surface.png"
   },
   "lysaya-gora": {
     "landscape": "assets/locations/lysaya-gora/landscape.webp",
     "outcrop": "assets/locations/lysaya-gora/outcrop.webp",
-    "surface": "assets/locations/lysaya-gora/surface.webp"
+    "surface": "assets/locations/lysaya-gora/surface.webp",
+    "landscapePng": "assets/locations/lysaya-gora/landscape.png",
+    "outcropPng": "assets/locations/lysaya-gora/outcrop.png",
+    "surfacePng": "assets/locations/lysaya-gora/surface.png"
   },
   "beloe-ozero": {
     "landscape": "assets/locations/beloe-ozero/landscape.webp",
     "outcrop": "assets/locations/beloe-ozero/outcrop.webp",
-    "surface": "assets/locations/beloe-ozero/surface.webp"
+    "surface": "assets/locations/beloe-ozero/surface.webp",
+    "landscapePng": "assets/locations/beloe-ozero/landscape.png",
+    "outcropPng": "assets/locations/beloe-ozero/outcrop.png",
+    "surfacePng": "assets/locations/beloe-ozero/surface.png"
   },
   "nizhnyaya-bannovka": {
     "landscape": "assets/locations/nizhnyaya-bannovka/landscape.webp",
     "outcrop": "assets/locations/nizhnyaya-bannovka/outcrop.webp",
-    "surface": "assets/locations/nizhnyaya-bannovka/surface.webp"
+    "surface": "assets/locations/nizhnyaya-bannovka/surface.webp",
+    "landscapePng": "assets/locations/nizhnyaya-bannovka/landscape.png",
+    "outcropPng": "assets/locations/nizhnyaya-bannovka/outcrop.png",
+    "surfacePng": "assets/locations/nizhnyaya-bannovka/surface.png"
   },
   "shirokiy-buerak": {
     "landscape": "assets/locations/shirokiy-buerak/landscape.webp",
     "outcrop": "assets/locations/shirokiy-buerak/outcrop.webp",
-    "surface": "assets/locations/shirokiy-buerak/surface.webp"
+    "surface": "assets/locations/shirokiy-buerak/surface.webp",
+    "landscapePng": "assets/locations/shirokiy-buerak/landscape.png",
+    "outcropPng": "assets/locations/shirokiy-buerak/outcrop.png",
+    "surfacePng": "assets/locations/shirokiy-buerak/surface.png"
   },
   "zaplatinovka": {
     "landscape": "assets/locations/zaplatinovka/landscape.webp",
     "outcrop": "assets/locations/zaplatinovka/outcrop.webp",
-    "surface": "assets/locations/zaplatinovka/surface.webp"
+    "surface": "assets/locations/zaplatinovka/surface.webp",
+    "landscapePng": "assets/locations/zaplatinovka/landscape.png",
+    "outcropPng": "assets/locations/zaplatinovka/outcrop.png",
+    "surfacePng": "assets/locations/zaplatinovka/surface.png"
   }
 }
