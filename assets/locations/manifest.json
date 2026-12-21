@@ -1,0 +1,32 @@
+{
+  "dubki": {
+    "landscape": "assets/locations/dubki/landscape.webp",
+    "outcrop": "assets/locations/dubki/outcrop.webp",
+    "surface": "assets/locations/dubki/surface.webp"
+  },
+  "lysaya-gora": {
+    "landscape": "assets/locations/lysaya-gora/landscape.webp",
+    "outcrop": "assets/locations/lysaya-gora/outcrop.webp",
+    "surface": "assets/locations/lysaya-gora/surface.webp"
+  },
+  "beloe-ozero": {
+    "landscape": "assets/locations/beloe-ozero/landscape.webp",
+    "outcrop": "assets/locations/beloe-ozero/outcrop.webp",
+    "surface": "assets/locations/beloe-ozero/surface.webp"
+  },
+  "nizhnyaya-bannovka": {
+    "landscape": "assets/locations/nizhnyaya-bannovka/landscape.webp",
+    "outcrop": "assets/locations/nizhnyaya-bannovka/outcrop.webp",
+    "surface": "assets/locations/nizhnyaya-bannovka/surface.webp"
+  },
+  "shirokiy-buerak": {
+    "landscape": "assets/locations/shirokiy-buerak/landscape.webp",
+    "outcrop": "assets/locations/shirokiy-buerak/outcrop.webp",
+    "surface": "assets/locations/shirokiy-buerak/surface.webp"
+  },
+  "zaplatinovka": {
+    "landscape": "assets/locations/zaplatinovka/landscape.webp",
+    "outcrop": "assets/locations/zaplatinovka/outcrop.webp",
+    "surface": "assets/locations/zaplatinovka/surface.webp"
+  }
+}
