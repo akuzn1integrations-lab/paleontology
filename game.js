@@ -58,7 +58,7 @@ initOrders();
 const hall=()=>museums[s.museumLevel||0],store=()=>shops[s.shopLevel||0];
 const displayed=()=>s.bag.filter(f=>f.display);
 const themes=[['Моллюски древних морей',[0,1,2]],['Морские позвоночные',[3,5,6]],['Редкости Поволжья',[4,5,6,7]]];
-function completedThemes(){const ids=new Set(displayed().map(f=>f.type));return themes.filter(t=>t[1].every(i=>ids.has(i)))}
+function completedThemes(){const ids=new Set(displayed().map(f=>legacyGroup(f.type)));return themes.filter(t=>t[1].every(i=>ids.has(i)))}
 const income=f=>Math.floor(attraction(f)*exhibitWeight(f))*(2+store()[2]);
 function exhibitWeight(f){const group=displayed().filter(x=>x.type===f.type).sort((a,b)=>b.condition-a.condition||attraction(b)-attraction(a));return [1,.5,.25,.1][group.indexOf(f)]??.05}
 function demand(type){return s.demand[type]??100}
