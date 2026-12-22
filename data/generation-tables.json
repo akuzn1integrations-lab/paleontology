@@ -1,0 +1,995 @@
+{
+  "sites": [
+    {
+      "site": "Дубки",
+      "layers": [
+        {
+          "age": "Верхний келловей",
+          "rock": "Глины",
+          "types": [
+            {
+              "id": 8,
+              "name": "Ammonitida",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Ammonitida",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://vjs.pgi.gov.pl/article/view/26587",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 9,
+              "name": "Belemnoidea",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnoidea",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://vjs.pgi.gov.pl/article/view/26587",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Nuculoma",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Nuculoma",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 11,
+              "name": "Palaeonucula",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Palaeonucula",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 12,
+              "name": "Meleagrinella",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Meleagrinella",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 13,
+              "name": "Astarte",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Astarte",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 14,
+              "name": "Pliosauridae indet.",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Pliosauridae indet.",
+                  "верхний келловей",
+                  "найден",
+                  "https://doi.org/10.3390/d16050290",
+                  "ПИН R-3575"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Нижний оксфорд",
+          "rock": "Глины и конкреции",
+          "types": [
+            {
+              "id": 15,
+              "name": "Cardioceras",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Cardioceras",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://vjs.pgi.gov.pl/article/view/26587",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 9,
+              "name": "Belemnoidea",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnoidea",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://vjs.pgi.gov.pl/article/view/26587",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 16,
+              "name": "Chlamys",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Chlamys",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 17,
+              "name": "Isognomon",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Isognomon",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 18,
+              "name": "Myophorella",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Myophorella",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Gastropoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Gastropoda",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Brachiopoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Brachiopoda",
+                  "келловей–оксфорд",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=1279",
+                  "обзор"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Лысая гора",
+      "layers": [
+        {
+          "age": "Кампан",
+          "rock": "Морские отложения",
+          "types": [
+            {
+              "id": 21,
+              "name": "Porifera",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Porifera",
+                  "кампан",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=3020",
+                  "обзор"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Палеоген (возраст уточняется)",
+          "rock": "Морские отложения",
+          "types": [
+            {
+              "id": 22,
+              "name": "Mollusca",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Mollusca",
+                  "палеоген",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=3020",
+                  "обзор"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Верхний сеноман",
+          "rock": "Морские отложения",
+          "types": [
+            {
+              "id": 23,
+              "name": "Mosasauroidea",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Mosasauroidea",
+                  "верхний сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2646",
+                  "обзор"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Белое Озеро",
+      "layers": [
+        {
+          "age": "Кампан — рыбушкинская свита",
+          "rock": "Фосфоритоносные пески",
+          "types": [
+            {
+              "id": 24,
+              "name": "Ischyodus bifurcatus",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Ischyodus bifurcatus",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 25,
+              "name": "Amylodon karamysh",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Amylodon karamysh",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Synechodus sp.",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Synechodus sp.",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 27,
+              "name": "Cretalamna cf. borealis",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Cretalamna cf. borealis",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 28,
+              "name": "Archaeolamna kopingensis",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Archaeolamna kopingensis",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 29,
+              "name": "Eostriatolamia segedini",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Eostriatolamia segedini",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 30,
+              "name": "Pseudocorax laevis",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Pseudocorax laevis",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 31,
+              "name": "Squalicorax kaupi",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Squalicorax kaupi",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 32,
+              "name": "Pachyrhizodus sp.",
+              "weight": 8,
+              "evidence": [
+                [
+                  "Pachyrhizodus sp.",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 33,
+              "name": "Saurocephalus lanciformis",
+              "weight": 8,
+              "evidence": [
+                [
+                  "Saurocephalus lanciformis",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 34,
+              "name": "Paralbula casei",
+              "weight": 8,
+              "evidence": [
+                [
+                  "Paralbula casei",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            },
+            {
+              "id": 35,
+              "name": "Enchodus",
+              "weight": 8,
+              "evidence": [
+                [
+                  "Enchodus",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Кампан — костеносный горизонт (игровой)",
+          "rock": "Фосфориты",
+          "types": [
+            {
+              "id": 36,
+              "name": "Mosasauridae",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Mosasauridae",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 37,
+              "name": "Plesiosauria",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Plesiosauria",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 38,
+              "name": "Polycotylidae",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Polycotylidae",
+                  "кампан",
+                  "найден",
+                  "https://www.sgu.ru/sites/default/files/page/files/geologi_21_veka_2017_sbornik-final.pdf#page=22",
+                  "сборник конференции, уточнить оригинал"
+                ]
+              ]
+            },
+            {
+              "id": 39,
+              "name": "морские черепахи",
+              "weight": 8,
+              "evidence": [
+                [
+                  "морские черепахи",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 40,
+              "name": "Pteranodontidae indet.",
+              "weight": 2,
+              "evidence": [
+                [
+                  "Pteranodontidae indet.",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.1017/S0016756820001119",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 41,
+              "name": "Azhdarchidae indet.",
+              "weight": 2,
+              "evidence": [
+                [
+                  "Azhdarchidae indet.",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.1017/S0016756820001119",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 42,
+              "name": "Bivalvia",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Bivalvia",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Brachiopoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Brachiopoda",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 43,
+              "name": "Lingulida",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Lingulida",
+                  "кампан",
+                  "найден",
+                  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 31,
+              "name": "Squalicorax kaupi",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Squalicorax kaupi",
+                  "кампан",
+                  "найден",
+                  "https://doi.org/10.54103/2039-4942/16954",
+                  "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Нижняя Банновка",
+      "layers": [
+        {
+          "age": "Турон — коньяк",
+          "rock": "Мергели",
+          "types": [
+            {
+              "id": 8,
+              "name": "Ammonitida",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Ammonitida",
+                  "турон–коньяк",
+                  "найден",
+                  "https://journals.rcsi.science/0869-592X/article/view/258542",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 44,
+              "name": "Inoceramidae",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Inoceramidae",
+                  "турон–коньяк",
+                  "найден",
+                  "https://journals.rcsi.science/0869-592X/article/view/258542",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 45,
+              "name": "Echinodermata",
+              "weight": 12,
+              "evidence": [
+                [
+                  "Echinodermata",
+                  "турон–коньяк",
+                  "найден",
+                  "https://journals.rcsi.science/0869-592X/article/view/258542",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 46,
+              "name": "Belemnitida",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnitida",
+                  "турон–коньяк",
+                  "найден",
+                  "https://journals.rcsi.science/0869-592X/article/view/258542",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Верхний кампан",
+          "rock": "Мергели",
+          "types": [
+            {
+              "id": 47,
+              "name": "Belemnitella langei",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnitella langei",
+                  "верхний кампан",
+                  "найден",
+                  "https://doi.org/10.7868/S0869592X17010033",
+                  ""
+                ]
+              ]
+            },
+            {
+              "id": 48,
+              "name": "Belemnitella pseudolanceolata",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnitella pseudolanceolata",
+                  "верхний кампан",
+                  "найден",
+                  "https://doi.org/10.7868/S0869592X17010033",
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Широкий Буерак",
+      "layers": [
+        {
+          "age": "Нижний апт — глины",
+          "rock": "Глины",
+          "types": [
+            {
+              "id": 49,
+              "name": "Deshayesites deshayesi",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Deshayesites deshayesi",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 46,
+              "name": "Belemnitida",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Belemnitida",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 42,
+              "name": "Bivalvia",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Bivalvia",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Gastropoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Gastropoda",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Нижний апт — конкреции",
+          "rock": "Сидерит",
+          "types": [
+            {
+              "id": 50,
+              "name": "Deshayesites sp.",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Deshayesites sp.",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 51,
+              "name": "Tropaeum sp.",
+              "weight": 30,
+              "evidence": [
+                [
+                  "Tropaeum sp.",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Gastropoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Gastropoda",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 37,
+              "name": "Plesiosauria",
+              "weight": 5,
+              "evidence": [
+                [
+                  "Plesiosauria",
+                  "нижний апт",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=2181",
+                  "вторичное описание"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Заплатиновка",
+      "layers": [
+        {
+          "age": "Сеноман",
+          "rock": "Глауконитовые пески",
+          "types": [
+            {
+              "id": 52,
+              "name": "Cretoxyrhina",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Cretoxyrhina",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 53,
+              "name": "Ptychodus",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Ptychodus",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Synechodus sp.",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Synechodus sp.",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 54,
+              "name": "Edaphodon sp.",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Edaphodon sp.",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 55,
+              "name": "Ischyodus sp.",
+              "weight": 18,
+              "evidence": [
+                [
+                  "Ischyodus sp.",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 56,
+              "name": "скаты",
+              "weight": 18,
+              "evidence": [
+                [
+                  "скаты",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 57,
+              "name": "Actinopterygii",
+              "weight": 8,
+              "evidence": [
+                [
+                  "Actinopterygii",
+                  "сеноман",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "age": "Нижний сантон",
+          "rock": "Морские отложения",
+          "types": [
+            {
+              "id": 42,
+              "name": "Bivalvia",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Bivalvia",
+                  "нижний сантон",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Gastropoda",
+              "weight": 25,
+              "evidence": [
+                [
+                  "Gastropoda",
+                  "нижний сантон",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            },
+            {
+              "id": 58,
+              "name": "кремневые губки",
+              "weight": 25,
+              "evidence": [
+                [
+                  "кремневые губки",
+                  "нижний сантон",
+                  "найден",
+                  "https://www.tursar.ru/page-joy.php?j=42",
+                  "вторичное описание"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Weights are gameplay assumptions; layer allocations provisional where sources only establish locality-wide age."
+}
