@@ -1,0 +1,1751 @@
+[
+  {
+    "id": 8,
+    "name": "Ammonitida",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Ammonitida",
+            "келловей–оксфорд",
+            "найден",
+            "https://vjs.pgi.gov.pl/article/view/26587",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Нижняя Банновка",
+        "age": "Турон — коньяк",
+        "evidence": [
+          [
+            "Ammonitida",
+            "турон–коньяк",
+            "найден",
+            "https://journals.rcsi.science/0869-592X/article/view/258542",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины, ядра, шовные линии",
+    "anatomy": "Спиральная камерная раковина; не копировать один вид на весь отряд",
+    "biology": "Камерная наружная раковина, морской образ жизни",
+    "scale": "От сантиметров до метров",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://vjs.pgi.gov.pl/article/view/26587",
+      "https://journals.rcsi.science/0869-592X/article/view/258542"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/8.webp",
+    "lifeAsset": "assets/reconstructions/8.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 9,
+    "name": "Belemnoidea",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Belemnoidea",
+            "келловей–оксфорд",
+            "найден",
+            "https://vjs.pgi.gov.pl/article/view/26587",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Belemnoidea",
+            "келловей–оксфорд",
+            "найден",
+            "https://vjs.pgi.gov.pl/article/view/26587",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Ростры, фрагмоконы",
+    "anatomy": "Конический ростр; кальмароподобное тело, ростр внутри",
+    "biology": "Плавающие кальмароподобные животные",
+    "scale": "Размеры сильно различались",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://vjs.pgi.gov.pl/article/view/26587"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/9.webp",
+    "lifeAsset": "assets/reconstructions/9.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 10,
+    "name": "Nuculoma",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Nuculoma",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки и ядра",
+    "anatomy": "Мелкая округло-треугольная створка; донный моллюск",
+    "biology": "Мелкие донные моллюски, вероятно зарывались в осадок",
+    "scale": "Точный размер местных экземпляров не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/10.webp",
+    "lifeAsset": "assets/reconstructions/10.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 11,
+    "name": "Palaeonucula",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Palaeonucula",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки, замок",
+    "anatomy": "Мелкая створка с рядом замочных зубов; форму сверить",
+    "biology": "Донный образ жизни",
+    "scale": "Не установлен для местных образцов",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/11.webp",
+    "lifeAsset": "assets/reconstructions/11.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 12,
+    "name": "Meleagrinella",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Meleagrinella",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки",
+    "anatomy": "Неравносторонняя створка; биссусное прикрепление условно",
+    "biology": "Эпибентос, возможное прикрепление биссусом",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/12.webp",
+    "lifeAsset": "assets/reconstructions/12.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 13,
+    "name": "Astarte",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Astarte",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки и замочные зубы",
+    "anatomy": "Концентрические линии роста; плотная створка",
+    "biology": "Донный моллюск с плотной раковиной",
+    "scale": "Обычно сантиметровый масштаб, местные размеры не установлены",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/13.webp",
+    "lifeAsset": "assets/reconstructions/13.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 14,
+    "name": "Pliosauridae indet.",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Pliosauridae indet.",
+            "верхний келловей",
+            "найден",
+            "https://doi.org/10.3390/d16050290",
+            "ПИН R-3575"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, кости; местная находка — фрагмент зуба",
+    "anatomy": "Фрагмент коронки зуба; четыре ласта, короткая шея условно",
+    "biology": "Морской хищник с четырьмя ластами",
+    "scale": "От нескольких метров у ряда форм; местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.3390/d16050290"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/14.webp",
+    "lifeAsset": "assets/reconstructions/14.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 15,
+    "name": "Cardioceras",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Cardioceras",
+            "келловей–оксфорд",
+            "найден",
+            "https://vjs.pgi.gov.pl/article/view/26587",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины и ядра",
+    "anatomy": "Ребристый завиток с вентральным килем; не наутилус",
+    "biology": "Ребристая камерная раковина с выраженной вентральной областью",
+    "scale": "Местный размер не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://vjs.pgi.gov.pl/article/view/26587"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/15.webp",
+    "lifeAsset": "assets/reconstructions/15.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 16,
+    "name": "Chlamys",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Chlamys",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Ребристые створки",
+    "anatomy": "Веерообразная радиально ребристая створка; гребешок",
+    "biology": "Гребешкоподобный донный моллюск",
+    "scale": "Сантиметровый масштаб у многих форм",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/16.webp",
+    "lifeAsset": "assets/reconstructions/16.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 17,
+    "name": "Isognomon",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Isognomon",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки, связочная площадка",
+    "anatomy": "Удлинённая створка, связочная площадка; прикреплённый моллюск",
+    "biology": "Прикрепление к субстрату биссусом у типичных представителей",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/17.webp",
+    "lifeAsset": "assets/reconstructions/17.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 18,
+    "name": "Myophorella",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Myophorella",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки, замок",
+    "anatomy": "Орнаментированная створка тригонииды; донный моллюск",
+    "biology": "Донный моллюск с орнаментированной раковиной",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/18.webp",
+    "lifeAsset": "assets/reconstructions/18.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 19,
+    "name": "Gastropoda",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Нижний оксфорд",
+        "evidence": [
+          [
+            "Gastropoda",
+            "келловей–оксфорд",
+            "найден",
+            "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — глины",
+        "evidence": [
+          [
+            "Gastropoda",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      },
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — конкреции",
+        "evidence": [
+          [
+            "Gastropoda",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      },
+      {
+        "site": "Заплатиновка",
+        "age": "Нижний сантон",
+        "evidence": [
+          [
+            "Gastropoda",
+            "нижний сантон",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины, ядра",
+    "anatomy": "Спиральная раковина; конкретный представитель условен",
+    "biology": "Ползающие и другие формы; многие имеют спиральную раковину",
+    "scale": "От миллиметров до десятков сантиметров и более",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://istina.msu.ru/media/publications/articles/557/d64/1271441/Tesakova_2008_Dubki.pdf",
+      "https://www.tursar.ru/page-joy.php?j=2181",
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/19.webp",
+    "lifeAsset": "assets/reconstructions/19.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 20,
+    "name": "Brachiopoda",
+    "occurrences": [
+      {
+        "site": "Дубки",
+        "age": "Верхний келловей",
+        "evidence": [
+          [
+            "Brachiopoda",
+            "келловей–оксфорд",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=1279",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Верхний келловей указан явно; нижний оксфорд не подтверждён."
+          ]
+        ]
+      },
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Brachiopoda",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки",
+    "anatomy": "Две дорсовентральные створки; ножка условна",
+    "biology": "Донные животные с брюшной и спинной створками",
+    "scale": "Часто сантиметровый масштаб",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://www.tursar.ru/page-joy.php?j=1279"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/20.webp",
+    "lifeAsset": "assets/reconstructions/20.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 21,
+    "name": "Porifera",
+    "occurrences": [
+      {
+        "site": "Лысая гора",
+        "age": "Кампан",
+        "evidence": [
+          [
+            "Porifera",
+            "кампан",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=3020",
+            "обзор"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Спикулы, скелет",
+    "anatomy": "Макроскопический пористый скелет; прикреплённая губка",
+    "biology": "Прикреплённые животные с системой водных каналов",
+    "scale": "От миллиметров до метров",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=3020"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/21.webp",
+    "lifeAsset": "assets/reconstructions/21.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 22,
+    "name": "Mollusca",
+    "occurrences": [
+      {
+        "site": "Лысая гора",
+        "age": "Палеоген (возраст уточняется)",
+        "evidence": [
+          [
+            "Mollusca",
+            "палеоген",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=3020",
+            "обзор"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины и другие твёрдые части",
+    "anatomy": "Одна раковина представителя; не универсальный портрет типа",
+    "biology": "Группа включает брюхоногих, двустворчатых и головоногих",
+    "scale": "Крайне разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=3020"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/22.webp",
+    "lifeAsset": "assets/reconstructions/22.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 23,
+    "name": "Mosasauroidea",
+    "occurrences": [
+      {
+        "site": "Лысая гора",
+        "age": "Верхний сеноман",
+        "evidence": [
+          [
+            "Mosasauroidea",
+            "верхний сеноман",
+            "найден",
+            "https://www.researchgate.net/publication/263504091_O_nahodke_mozazavra_v_senomane_Rossii",
+            "Предчелюстная кость, Лысая гора 3."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Предчелюстная кость из Лысой горы 3; определена как Mosasauridae indet. в публикации 2009.",
+    "anatomy": "Фрагмент предчелюстной кости; ранняя водная ящерица без гигантизма",
+    "biology": "Ранняя мозазавроидная ящерица; степень водной специализации местного животного неизвестна.",
+    "scale": "Различны; местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.researchgate.net/publication/263504091_O_nahodke_mozazavra_v_senomane_Rossii"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/23.webp",
+    "lifeAsset": "assets/reconstructions/23.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 24,
+    "name": "Ischyodus bifurcatus",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Ischyodus bifurcatus",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубные пластины",
+    "anatomy": "Зубная пластина химеры; длинный хвост, крупные грудные плавники",
+    "biology": "Морская химера с зубными пластинами",
+    "scale": "Размер тела по местному материалу не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/24.webp",
+    "lifeAsset": "assets/reconstructions/24.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 25,
+    "name": "Amylodon karamysh",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Amylodon karamysh",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубные пластины",
+    "anatomy": "Зубная пластина с режущими участками; химера, не акула",
+    "biology": "Морская рыба; облик тела реконструируется по родственным формам",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954",
+      "https://palass.org/sites/default/files/media/publications/palaeontology/volume_38/vol38_part3_pp659-664.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/25.webp",
+    "lifeAsset": "assets/reconstructions/25.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 26,
+    "name": "Synechodus sp.",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Synechodus sp.",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      },
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Synechodus sp.",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Сеноманский фосфоритовый горизонт; для Synechodus точный слой не указан."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы",
+    "anatomy": "Многовершинный зуб; условная вымершая акула",
+    "biology": "Вымершая акула; форма тела местного таксона неизвестна",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954",
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/26.webp",
+    "lifeAsset": "assets/reconstructions/26.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 27,
+    "name": "Cretalamna cf. borealis",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Cretalamna cf. borealis",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы; определение cf. предварительное",
+    "anatomy": "Режущий зуб с боковыми вершинами; cf. не точный вид",
+    "biology": "Морская акула с режущими зубами",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/27.webp",
+    "lifeAsset": "assets/reconstructions/27.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 28,
+    "name": "Archaeolamna kopingensis",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Archaeolamna kopingensis",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы",
+    "anatomy": "Зуб с центральной вершиной и боковыми зубчиками; акула",
+    "biology": "Морская акула, известная преимущественно по зубам",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/28.webp",
+    "lifeAsset": "assets/reconstructions/28.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 29,
+    "name": "Eostriatolamia segedini",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Eostriatolamia segedini",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы",
+    "anatomy": "Узкий зуб с боковыми вершинами; акула",
+    "biology": "Морская акула с узкими зубами",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/29.webp",
+    "lifeAsset": "assets/reconstructions/29.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 30,
+    "name": "Pseudocorax laevis",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Pseudocorax laevis",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы",
+    "anatomy": "Режущий зуб; контур сверить с таблицей",
+    "biology": "Морская акула; мягкие ткани неизвестны",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/30.webp",
+    "lifeAsset": "assets/reconstructions/30.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 31,
+    "name": "Squalicorax kaupi",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Squalicorax kaupi",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      },
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Squalicorax kaupi",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы",
+    "anatomy": "Зазубренный режущий зуб; акула",
+    "biology": "Акула с режущими зубами",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/31.webp",
+    "lifeAsset": "assets/reconstructions/31.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 32,
+    "name": "Pachyrhizodus sp.",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Pachyrhizodus sp.",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, челюсти, кости",
+    "anatomy": "Зуб или челюстной фрагмент; веретеновидная костная рыба",
+    "biology": "Активная морская костная рыба",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/32.webp",
+    "lifeAsset": "assets/reconstructions/32.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 33,
+    "name": "Saurocephalus lanciformis",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Saurocephalus lanciformis",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы и челюстные кости",
+    "anatomy": "Зуб и челюсть; вытянутая хищная рыба",
+    "biology": "Удлинённые челюсти с острыми зубами",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/33.webp",
+    "lifeAsset": "assets/reconstructions/33.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 34,
+    "name": "Paralbula casei",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Paralbula casei",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы и зубные элементы",
+    "anatomy": "Дробящий зуб; условная костная рыба",
+    "biology": "Рыба с дробящим зубным аппаратом",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/34.webp",
+    "lifeAsset": "assets/reconstructions/34.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 35,
+    "name": "Enchodus",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — рыбушкинская свита",
+        "evidence": [
+          [
+            "Enchodus",
+            "кампан",
+            "найден",
+            "https://doi.org/10.54103/2039-4942/16954",
+            "cf. — предварительное видовое определение; 18 из 20 таксонов извлечены из доступного текста"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы; в публикации 2022 указаны E. cf. dirus, E. cf. gladiolus и E. petrosus.",
+    "anatomy": "Клыковидный зуб; хищная костная рыба",
+    "biology": "Морская рыба с крупными клыковидными зубами",
+    "scale": "Различны, местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.54103/2039-4942/16954"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/35.webp",
+    "lifeAsset": "assets/reconstructions/35.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 36,
+    "name": "Mosasauridae",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Mosasauridae",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, позвонки, кости",
+    "anatomy": "Зуб или позвонок; морская рептилия с хвостовым движителем",
+    "biology": "Морские рептилии с ластами и хвостовым движителем",
+    "scale": "От нескольких метров до более 10 м у отдельных форм",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/36.webp",
+    "lifeAsset": "assets/reconstructions/36.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 37,
+    "name": "Plesiosauria",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Plesiosauria",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — конкреции",
+        "evidence": [
+          [
+            "Plesiosauria",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, позвонки, кости",
+    "anatomy": "Позвонок; четыре ласта, длина шеи неопределённа",
+    "biology": "Четыре ласта, различная длина шеи",
+    "scale": "От нескольких метров до более 10 м у отдельных форм",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/37.webp",
+    "lifeAsset": "assets/reconstructions/37.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 38,
+    "name": "Polycotylidae",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Polycotylidae",
+            "кампан",
+            "найден",
+            "https://www.sgu.ru/sites/default/files/page/files/geologi_21_veka_2017_sbornik-final.pdf#page=22",
+            "сборник конференции, уточнить оригинал"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Фрагмент симфиза нижней челюсти из Белого Озера.",
+    "anatomy": "Фрагмент симфиза; короткошеий плезиозавр",
+    "biology": "Обычно короткая шея и удлинённая морда",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/38.webp",
+    "lifeAsset": "assets/reconstructions/38.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 39,
+    "name": "морские черепахи",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "морские черепахи",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Панцирь, кости",
+    "anatomy": "Фрагмент панциря; морская черепаха без точного вида",
+    "biology": "Водные рептилии, дышащие воздухом",
+    "scale": "Различны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/39.webp",
+    "lifeAsset": "assets/reconstructions/39.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 40,
+    "name": "Pteranodontidae indet.",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Pteranodontidae indet.",
+            "кампан",
+            "найден",
+            "https://doi.org/10.1017/S0016756820001119",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Шейный позвонок, части лопатки, плечевой и запястных костей, бедренная кость.",
+    "anatomy": "Фрагмент кости; крыло на четвёртом пальце, без перьев",
+    "biology": "Летающие рептилии, беззубые челюсти у известных представителей",
+    "scale": "Размах крыльев 5,2–6,5 м по оценкам бедренной и запястной костей Белого Озера.",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.1017/S0016756820001119"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/40.webp",
+    "lifeAsset": "assets/reconstructions/40.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 41,
+    "name": "Azhdarchidae indet.",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Azhdarchidae indet.",
+            "кампан",
+            "найден",
+            "https://doi.org/10.1017/S0016756820001119",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Кости, шейные позвонки",
+    "anatomy": "Фрагмент челюсти или крыловой кости; длинная шея, без зубов",
+    "biology": "Длинношеие летающие рептилии; многие могли кормиться на суше",
+    "scale": "От небольших до гигантских форм; местный неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://doi.org/10.1017/S0016756820001119"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/41.webp",
+    "lifeAsset": "assets/reconstructions/41.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 42,
+    "name": "Bivalvia",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Bivalvia",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — глины",
+        "evidence": [
+          [
+            "Bivalvia",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      },
+      {
+        "site": "Заплатиновка",
+        "age": "Нижний сантон",
+        "evidence": [
+          [
+            "Bivalvia",
+            "нижний сантон",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки, ядра",
+    "anatomy": "Створка; условный представитель класса",
+    "biology": "Донные животные с двумя боковыми створками",
+    "scale": "Разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/42.webp",
+    "lifeAsset": "assets/reconstructions/42.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 43,
+    "name": "Lingulida",
+    "occurrences": [
+      {
+        "site": "Белое Озеро",
+        "age": "Кампан — костеносный горизонт (игровой)",
+        "evidence": [
+          [
+            "Lingulida",
+            "кампан",
+            "найден",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Органофосфатные створки",
+    "anatomy": "Языковидная органофосфатная створка; ножка",
+    "biology": "Многие формы живут в осадке, имеют ножку",
+    "scale": "Часто сантиметровый масштаб",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141157/",
+      "https://doi.org/10.1134/S0031030114030034"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/43.webp",
+    "lifeAsset": "assets/reconstructions/43.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 44,
+    "name": "Inoceramidae",
+    "occurrences": [
+      {
+        "site": "Нижняя Банновка",
+        "age": "Турон — коньяк",
+        "evidence": [
+          [
+            "Inoceramidae",
+            "турон–коньяк",
+            "найден",
+            "https://journals.rcsi.science/0869-592X/article/view/258542",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Створки, призматические фрагменты",
+    "anatomy": "Крупная створка с концентрическими складками; масштаб отдельно",
+    "biology": "Морские донные моллюски",
+    "scale": "В Нижней Банновке отдельные створки превышают 1 м.",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://journals.rcsi.science/0869-592X/article/view/258542"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/44.webp",
+    "lifeAsset": "assets/reconstructions/44.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 45,
+    "name": "Echinodermata",
+    "occurrences": [
+      {
+        "site": "Нижняя Банновка",
+        "age": "Турон — коньяк",
+        "evidence": [
+          [
+            "Echinodermata",
+            "турон–коньяк",
+            "найден",
+            "https://journals.rcsi.science/0869-592X/article/view/258542",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Известковые пластинки, иглы, членики",
+    "anatomy": "Известковая пластинка или панцирь ежа; представитель условен",
+    "biology": "Морские животные с водно-сосудистой системой",
+    "scale": "Разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://journals.rcsi.science/0869-592X/article/view/258542"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/45.webp",
+    "lifeAsset": "assets/reconstructions/45.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 46,
+    "name": "Belemnitida",
+    "occurrences": [
+      {
+        "site": "Нижняя Банновка",
+        "age": "Турон — коньяк",
+        "evidence": [
+          [
+            "Belemnitida",
+            "турон–коньяк",
+            "найден",
+            "https://journals.rcsi.science/0869-592X/article/view/258542",
+            ""
+          ]
+        ]
+      },
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — глины",
+        "evidence": [
+          [
+            "Belemnitida",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Ростры",
+    "anatomy": "Ростр; внутренний скелет головоногого",
+    "biology": "Плавающие животные с внутренней раковиной",
+    "scale": "Различны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://journals.rcsi.science/0869-592X/article/view/258542"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/46.webp",
+    "lifeAsset": "assets/reconstructions/46.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 47,
+    "name": "Belemnitella langei",
+    "occurrences": [
+      {
+        "site": "Нижняя Банновка",
+        "age": "Верхний кампан",
+        "evidence": [
+          [
+            "Belemnitella langei",
+            "верхний кампан",
+            "найден",
+            "https://www.cretaceous.ru/files/pub/people/guzhikov/guzhikovetal_2017_eng_.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Ростр МЗ МГУ 126/2; в исследовании 2017 один экземпляр.",
+    "anatomy": "Ростр 126/2; контур по публикации",
+    "biology": "Морской головоногий с внутренним ростром",
+    "scale": "Размер тела неизвестен по местным рострам",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.cretaceous.ru/files/pub/people/guzhikov/guzhikovetal_2017_eng_.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/47.webp",
+    "lifeAsset": "assets/reconstructions/47.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 48,
+    "name": "Belemnitella pseudolanceolata",
+    "occurrences": [
+      {
+        "site": "Нижняя Банновка",
+        "age": "Верхний кампан",
+        "evidence": [
+          [
+            "Belemnitella pseudolanceolata",
+            "верхний кампан",
+            "найден",
+            "https://www.cretaceous.ru/files/pub/people/guzhikov/guzhikovetal_2017_eng_.pdf",
+            ""
+          ]
+        ]
+      }
+    ],
+    "fossil": "Ростры МЗ МГУ 126/1, 126/3, 126/4; определение по морфологии и индексу Шатского.",
+    "anatomy": "Ростр 126/1, 3, 4; контур по публикации",
+    "biology": "Плавающий головоногий",
+    "scale": "Размер тела неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.cretaceous.ru/files/pub/people/guzhikov/guzhikovetal_2017_eng_.pdf"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/48.webp",
+    "lifeAsset": "assets/reconstructions/48.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 49,
+    "name": "Deshayesites deshayesi",
+    "occurrences": [
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — глины",
+        "evidence": [
+          [
+            "Deshayesites deshayesi",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины и ядра; руководящие ископаемые",
+    "anatomy": "Ребристая камерная раковина; видовые признаки по таблице",
+    "biology": "Аммонит с ребристой камерной раковиной",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=2181"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/49.webp",
+    "lifeAsset": "assets/reconstructions/49.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 50,
+    "name": "Deshayesites sp.",
+    "occurrences": [
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — конкреции",
+        "evidence": [
+          [
+            "Deshayesites sp.",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины и ядра",
+    "anatomy": "Ребристая раковина; вид не определён",
+    "biology": "Морской аммонит",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=2181"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/50.webp",
+    "lifeAsset": "assets/reconstructions/50.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 51,
+    "name": "Tropaeum sp.",
+    "occurrences": [
+      {
+        "site": "Широкий Буерак",
+        "age": "Нижний апт — конкреции",
+        "evidence": [
+          [
+            "Tropaeum sp.",
+            "нижний апт",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=2181",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Раковины и ядра",
+    "anatomy": "Гетероморфная раковина; геометрию сверить",
+    "biology": "Гетероморфный аммонит с необычной формой завитка",
+    "scale": "Местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=2181"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/51.webp",
+    "lifeAsset": "assets/reconstructions/51.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 52,
+    "name": "Cretoxyrhina",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Cretoxyrhina",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Сеноманский фосфоритовый горизонт; для Synechodus точный слой не указан."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, редкие элементы скелета",
+    "anatomy": "Режущий зуб; крупная ламнообразная акула",
+    "biology": "Активная морская акула",
+    "scale": "Крупные формы достигали нескольких метров; местный размер неизвестен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/52.webp",
+    "lifeAsset": "assets/reconstructions/52.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 53,
+    "name": "Ptychodus",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Ptychodus",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Сеноманский фосфоритовый горизонт; для Synechodus точный слой не указан."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы и зубные ряды",
+    "anatomy": "Широкий дробящий зуб; обтекаемая акула открытой воды",
+    "biology": "Быстро плавающая акула открытой воды; форма тела известна по сочленённым находкам из Мексики.",
+    "scale": "До примерно 10 м по оценкам для рода; местный размер неизвестен.",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040243/"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/53.webp",
+    "lifeAsset": "assets/reconstructions/53.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 54,
+    "name": "Edaphodon sp.",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Edaphodon sp.",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Сеноманский фосфоритовый горизонт; для Synechodus точный слой не указан."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубные пластины",
+    "anatomy": "Нижнечелюстная зубная пластина; химера",
+    "biology": "Морская химера",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/54.webp",
+    "lifeAsset": "assets/reconstructions/54.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 55,
+    "name": "Ischyodus sp.",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Ischyodus sp.",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "Сообщается во вторичном описании местонахождения; первичная публикация не установлена. Сеноманский фосфоритовый горизонт; для Synechodus точный слой не указан."
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубные пластины",
+    "anatomy": "Нёбная зубная пластина; химера",
+    "biology": "Морская химера",
+    "scale": "Не установлен",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/55.webp",
+    "lifeAsset": "assets/reconstructions/55.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 56,
+    "name": "скаты",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "скаты",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, шипы, редкие скелеты",
+    "anatomy": "Зуб ската; уплощённое тело условного представителя",
+    "biology": "У многих уплощённое тело и широкие грудные плавники",
+    "scale": "Разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/56.webp",
+    "lifeAsset": "assets/reconstructions/56.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 57,
+    "name": "Actinopterygii",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Сеноман",
+        "evidence": [
+          [
+            "Actinopterygii",
+            "сеноман",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Зубы, чешуя, кости",
+    "anatomy": "Чешуя или зуб; условная лучепёрая рыба",
+    "biology": "Плавники поддерживаются лучами",
+    "scale": "Крайне разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/57.webp",
+    "lifeAsset": "assets/reconstructions/57.webp",
+    "approval": "draft"
+  },
+  {
+    "id": 58,
+    "name": "кремневые губки",
+    "occurrences": [
+      {
+        "site": "Заплатиновка",
+        "age": "Нижний сантон",
+        "evidence": [
+          [
+            "кремневые губки",
+            "нижний сантон",
+            "найден",
+            "https://www.tursar.ru/page-joy.php?j=42",
+            "вторичное описание"
+          ]
+        ]
+      }
+    ],
+    "fossil": "Кремнезёмные спикулы и скелеты",
+    "anatomy": "Макроскопический кремнезёмный скелет; пористая губка",
+    "biology": "Прикреплённые водные животные",
+    "scale": "Разнообразны",
+    "uncertainty": "Облик мягких тканей и окраска условны; сведения о размере и питании относятся к группе, если местный экземпляр не позволяет уточнить их.",
+    "referenceCandidates": [
+      "https://www.tursar.ru/page-joy.php?j=42"
+    ],
+    "referenceStatus": "Иллюстративные таблицы и права не проверены; до генерации выбрать конкретный рисунок/экземпляр.",
+    "fossilAsset": "assets/fossils/58.webp",
+    "lifeAsset": "assets/reconstructions/58.webp",
+    "approval": "draft"
+  }
+]
