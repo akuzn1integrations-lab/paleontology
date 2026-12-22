@@ -57,3 +57,16 @@ nav button .ui-art{width:44px;height:44px;object-fit:contain}nav button.active{b
 .bar{border:1px solid #c59b62;background:#172c30}.bar i{background:#567c58 url("assets/ui/f/green-fill.webp") center/100% 100% no-repeat}
 @media(max-width:1000px){.painted-atlas{grid-template-columns:1fr}.painted-atlas .site-hud{margin:8px;display:block}.site-landscape{float:right;width:32%;height:110px}.stat{grid-template-columns:30px 1fr}.stat .ui-art{width:30px;height:30px}}
 @media(max-width:600px){.stat{display:block;text-align:center;padding:4px}.stat .ui-art{width:26px;height:26px}.stat b{font-size:14px}nav button{min-width:56px;min-height:66px;padding:4px;font-size:11px}nav button .ui-art{width:32px;height:32px}.painted-atlas .atlas-pin b{display:none}.painted-atlas .atlas-pin.selected b{display:block;font-size:10px;padding:4px 6px}.painted-atlas .atlas-pin .pin-landscape{width:48px;height:40px}.site-landscape{float:none;width:100%;height:110px}}
+
+/* 0.12.2d.1 — framed map callouts */
+.painted-atlas .map-leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.map-leaders path{stroke:#49321e;stroke-width:2.5;fill:none;stroke-linecap:round;filter:drop-shadow(0 0 1px #fff4c9)}
+.map-leaders circle{fill:#49321e;stroke:#fff0c5;stroke-width:2}.map-leaders .selected path{stroke:#ffdc85;stroke-width:3}.map-leaders .selected circle{fill:#ffdc85;stroke:#49321e}
+.painted-atlas .atlas-pin{box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:5px;border:2px solid #c59b62;border-radius:9px;background:#263e43;box-shadow:inset 0 0 0 2px #705437,0 4px 9px #392c20aa;white-space:normal}
+.painted-atlas .atlas-pin .pin-landscape{width:100%;height:0;flex:1;min-height:0;object-fit:contain;filter:none}
+.painted-atlas .atlas-pin b,.painted-atlas .atlas-pin.selected b{display:block;position:static;transform:none;width:100%;padding:2px 3px;background:none;font-size:12px;line-height:1.15;text-align:center;overflow-wrap:anywhere}
+.painted-atlas .atlas-pin.selected{background:#345b50;border-color:#ffe2a7;outline:2px solid #f6d487;outline-offset:1px;filter:none}
+.painted-atlas .atlas-pin .pin-number{display:none}
+.painted-atlas .compact-pins .atlas-pin b,.painted-atlas .compact-pins .atlas-pin.selected b{display:none}
+.painted-atlas .compact-pins .atlas-pin .pin-number{display:block;width:auto;height:auto;border:0;font-size:11px;line-height:1;color:#fff9ee}
+.painted-atlas .directory-only .atlas-pin{display:none}
