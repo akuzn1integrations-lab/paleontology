@@ -156,3 +156,6 @@
 - [ ] Rebalance and rerun with optimized strategies and actual pointer actions.
 - [ ] Browser/mobile and real save reload checks.
 - [ ] Visual work deferred until gameplay validation.
+
+## 0.9.1 — provisional balance
+2,000 runs total (5 configurations × 4 policies × 100 seeds × 100 days). Initial three configurations used flawed target sorting and unchecked upgrade payment; final configuration corrects both. Final mean cash / days below expedition reserve / grants: museum 22135/0/0, orders 15144/0/0, sales 636/1/1, mixed 124176/0/0. All 100 seeds per policy avoided recovery grants in first 30 days in simulator. Final parameters: start 600, Dubki 45, cleaning 4/3/2, interest decay 8%, floor 22%, find floor 35%, base risks 9/45, sale prices ×2.5, order multipliers 1.7/2.1. Regression 11/11. Simulator approximate, recovery threshold differs from actual UI, mixed policy excessive wealth; balance not final. Next: cap snowball, validate 365 days, actual browser pointer and save tests. Visuals deferred.
