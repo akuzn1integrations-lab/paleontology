@@ -149,3 +149,10 @@
 - [x] ORD-01: три активных возобновляемых заказа, вид, количество, сохранность, заказчик, срок или бессрочный режим.
 - [x] ORD-02: передача из фондов, повышенная оплата, опыт, сохранение атласа, просрочка без штрафа, статистика.
 - [ ] ORD-03: баланс частоты, сроков и вознаграждений, проверка браузера и долгосрочной экономики; оценить ротацию бессрочных заказов.
+
+## 0.9 — QA
+- [x] 11 regression checks, legacy atlas fix and order rejection.
+- [x] Baseline 180 simulations; see QA_REPORT.md.
+- [ ] Rebalance and rerun with optimized strategies and actual pointer actions.
+- [ ] Browser/mobile and real save reload checks.
+- [ ] Visual work deferred until gameplay validation.
