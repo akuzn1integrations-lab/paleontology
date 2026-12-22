@@ -1,0 +1,808 @@
+[
+  {
+    "id": "A01",
+    "path": "assets/ui/a/map.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      443,
+      408
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A02",
+    "path": "assets/ui/a/backpack.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      412,
+      396
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A03",
+    "path": "assets/ui/a/atlas.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      402,
+      411
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A04",
+    "path": "assets/ui/a/museum.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      438,
+      359
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A05",
+    "path": "assets/ui/a/shop.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      432,
+      377
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A06",
+    "path": "assets/ui/a/settings.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      363,
+      366
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "A07",
+    "path": "assets/ui/a/mentor.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      426,
+      314
+    ],
+    "source": "a_clean_illustrated_game_icon_set_on_transparent_c.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B01",
+    "path": "assets/ui/b/coins.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      402,
+      338
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B02",
+    "path": "assets/ui/b/calendar.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      462,
+      388
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B03",
+    "path": "assets/ui/b/rank.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      398,
+      404
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B04",
+    "path": "assets/ui/b/finds.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      431,
+      418
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B05",
+    "path": "assets/ui/b/title.webp",
+    "size": [
+      1024,
+      208
+    ],
+    "native_crop": [
+      1326,
+      253
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "B06",
+    "path": "assets/ui/b/hud-base.webp",
+    "size": [
+      1024,
+      128
+    ],
+    "native_crop": [
+      1734,
+      192
+    ],
+    "source": "a_high_detail_illustrated_game_ui_asset_sheet_on_a.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C01",
+    "path": "assets/ui/c/dubki.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      500,
+      411
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C02",
+    "path": "assets/ui/c/lysaya-gora.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      489,
+      410
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C03",
+    "path": "assets/ui/c/beloe-ozero.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      507,
+      408
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C04",
+    "path": "assets/ui/c/nizhnyaya-bannovka.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      497,
+      404
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C05",
+    "path": "assets/ui/c/shirokiy-buerak.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      485,
+      416
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "C06",
+    "path": "assets/ui/c/zaplatinovka.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "native_crop": [
+      506,
+      410
+    ],
+    "source": "a_clean_illustration_sheet_of_six_detailed_landsca.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D01",
+    "path": "assets/ui/d/nameplate.webp",
+    "size": [
+      1024,
+      241
+    ],
+    "native_crop": [
+      1003,
+      224
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D02",
+    "path": "assets/ui/d/pin-base.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      205,
+      289
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D03",
+    "path": "assets/ui/d/ammonite.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      329,
+      323
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D04",
+    "path": "assets/ui/d/belemnite.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      328,
+      322
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D05",
+    "path": "assets/ui/d/bivalve.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      326,
+      321
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D06",
+    "path": "assets/ui/d/shark-tooth.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      331,
+      322
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D07",
+    "path": "assets/ui/d/bone.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      329,
+      323
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D08",
+    "path": "assets/ui/d/rock.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      333,
+      323
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "D09",
+    "path": "assets/ui/d/selection.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      333,
+      341
+    ],
+    "source": "a_clean_illustration_sheet_on_a_transparent_checke.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E01",
+    "path": "assets/ui/e/primary.webp",
+    "size": [
+      1024,
+      277
+    ],
+    "native_crop": [
+      580,
+      150
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E02",
+    "path": "assets/ui/e/secondary.webp",
+    "size": [
+      1024,
+      262
+    ],
+    "native_crop": [
+      484,
+      118
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E03",
+    "path": "assets/ui/e/round.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      195,
+      192
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E04",
+    "path": "assets/ui/e/journal-panel.webp",
+    "size": [
+      1024,
+      609
+    ],
+    "native_crop": [
+      744,
+      438
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E05",
+    "path": "assets/ui/e/teal-panel.webp",
+    "size": [
+      1024,
+      313
+    ],
+    "native_crop": [
+      649,
+      191
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E06",
+    "path": "assets/ui/e/paper-card.webp",
+    "size": [
+      1024,
+      425
+    ],
+    "native_crop": [
+      547,
+      222
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E07",
+    "path": "assets/ui/e/modal-frame.webp",
+    "size": [
+      1024,
+      756
+    ],
+    "native_crop": [
+      504,
+      370
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E08",
+    "path": "assets/ui/e/nav-base.webp",
+    "size": [
+      1024,
+      150
+    ],
+    "native_crop": [
+      939,
+      125
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E09",
+    "path": "assets/ui/e/inventory-slot.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      195,
+      198
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "E10",
+    "path": "assets/ui/e/separator.webp",
+    "size": [
+      1024,
+      141
+    ],
+    "native_crop": [
+      580,
+      72
+    ],
+    "source": "a_clean_transparent_background_asset_sheet_in_a_co.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F01",
+    "path": "assets/ui/f/progress-frame.webp",
+    "size": [
+      1024,
+      150
+    ],
+    "native_crop": [
+      1673,
+      223
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F02",
+    "path": "assets/ui/f/green-fill.webp",
+    "size": [
+      1024,
+      77
+    ],
+    "native_crop": [
+      1578,
+      95
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F03",
+    "path": "assets/ui/f/teal-fill.webp",
+    "size": [
+      1024,
+      77
+    ],
+    "native_crop": [
+      1585,
+      96
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F04",
+    "path": "assets/ui/f/condition.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      257,
+      311
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F05",
+    "path": "assets/ui/f/time.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      232,
+      318
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F06",
+    "path": "assets/ui/f/xp.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      255,
+      267
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F07",
+    "path": "assets/ui/f/star.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      244,
+      238
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F08",
+    "path": "assets/ui/f/warning.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      267,
+      243
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F09",
+    "path": "assets/ui/f/locked.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      203,
+      277
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "F10",
+    "path": "assets/ui/f/complete.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      255,
+      268
+    ],
+    "source": "a_clean_transparent_png_ui_asset_sheet_in_the_same.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G01",
+    "path": "assets/ui/g/brush.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      448,
+      471
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G02",
+    "path": "assets/ui/g/pick.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      437,
+      452
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G03",
+    "path": "assets/ui/g/needle.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      431,
+      430
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G04",
+    "path": "assets/ui/g/loupe.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      416,
+      469
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G05",
+    "path": "assets/ui/g/guide.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      414,
+      475
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "G06",
+    "path": "assets/ui/g/scope.webp",
+    "size": [
+      512,
+      512
+    ],
+    "native_crop": [
+      332,
+      481
+    ],
+    "source": "a_clean_transparent_background_illustration_sheet.png",
+    "status": "local draft"
+  },
+  {
+    "id": "H01",
+    "path": "assets/ui/h/paper.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "source": "prepared H",
+    "status": "local draft"
+  },
+  {
+    "id": "H02",
+    "path": "assets/ui/h/leather.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "source": "prepared H",
+    "status": "local draft"
+  },
+  {
+    "id": "H03",
+    "path": "assets/ui/h/wood.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "source": "prepared H",
+    "status": "local draft"
+  },
+  {
+    "id": "H04",
+    "path": "assets/ui/h/brass.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "source": "prepared H",
+    "status": "local draft"
+  },
+  {
+    "id": "H05",
+    "path": "assets/ui/h/cloth.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "source": "prepared H",
+    "status": "local draft"
+  }
+]

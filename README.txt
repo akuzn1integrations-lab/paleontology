@@ -1,0 +1,3 @@
+H01–H05: paper, leather, wood, brass, cloth. Cropped from approved sheet (~450 px each), resampled to 1024×1024; opposing edges blended over 96 px. Lossless WebP and prepared PNG. No native 1024 detail. Visual in-game acceptance pending.
+
+UI Assets 0.12.2c — локальная библиотека. 59 PNG + 59 WebP, дополнительная карта PNG/WebP. Исходные листы нарезаны и масштабированы, не нативное разрешение. RGB-листы C/G: автоматическое удаление светлого фона, возможны остаточные ореолы и обрезка краёв; требуется ручная проверка. Геология C и геопривязка карты не проверены. Рамки требуют настройки масштабирования, текстуры — визуальной проверки стыков. Не загружено в GitHub. manifest.json содержит пути и размеры.
