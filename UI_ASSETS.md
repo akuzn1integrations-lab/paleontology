@@ -22,15 +22,15 @@
 | C04 | nizhnyaya-bannovka | assets/ui/c/nizhnyaya-bannovka.webp | художественно утверждён; техническая и геологическая проверка ожидается |
 | C05 | shirokiy-buerak | assets/ui/c/shirokiy-buerak.webp | художественно утверждён; техническая и геологическая проверка ожидается |
 | C06 | zaplatinovka | assets/ui/c/zaplatinovka.webp | художественно утверждён; техническая и геологическая проверка ожидается |
-| D01 | nameplate | assets/ui/d/nameplate.webp | план |
-| D02 | pin-base | assets/ui/d/pin-base.webp | план |
-| D03 | ammonite | assets/ui/d/ammonite.webp | план |
-| D04 | belemnite | assets/ui/d/belemnite.webp | план |
-| D05 | bivalve | assets/ui/d/bivalve.webp | план |
-| D06 | shark-tooth | assets/ui/d/shark-tooth.webp | план |
-| D07 | bone | assets/ui/d/bone.webp | план |
-| D08 | rock | assets/ui/d/rock.webp | план |
-| D09 | selection | assets/ui/d/selection.webp | план |
+| D01 | nameplate | assets/ui/d/nameplate.webp | художественно утверждён; техническая подготовка ожидается |
+| D02 | pin-base | assets/ui/d/pin-base.webp | художественно утверждён; техническая подготовка ожидается |
+| D03 | ammonite | assets/ui/d/ammonite.webp | художественно утверждён; техническая подготовка ожидается |
+| D04 | belemnite | assets/ui/d/belemnite.webp | художественно утверждён; техническая подготовка ожидается |
+| D05 | bivalve | assets/ui/d/bivalve.webp | художественно утверждён; техническая подготовка ожидается |
+| D06 | shark-tooth | assets/ui/d/shark-tooth.webp | художественно утверждён; техническая подготовка ожидается |
+| D07 | bone | assets/ui/d/bone.webp | художественно утверждён; техническая подготовка ожидается |
+| D08 | rock | assets/ui/d/rock.webp | художественно утверждён; техническая подготовка ожидается |
+| D09 | selection | assets/ui/d/selection.webp | художественно утверждён; техническая подготовка ожидается |
 | E01 | primary | assets/ui/e/primary.webp | план |
 | E02 | secondary | assets/ui/e/secondary.webp | план |
 | E03 | round | assets/ui/e/round.webp | план |
@@ -71,3 +71,5 @@
 Набор B утверждён пользователем. Итого A+B: 13/59 художественно утверждены, техническая подготовка ожидается. Следующий C: шесть геологических миниатюр, без надписей и рамок, в стиле A/B; геологическая сверка до релиза.
 
 Набор C утверждён во второй редакции: живописные пейзажные виньетки с небом вместо изометрических диорам. 19/59 художественно утверждены. Геология, прозрачность и размеры требуют проверки; следующий D — маркеры и таблички в едином стиле A/B/C.
+
+Набор D утверждён. Итого 28/59 художественно утверждены. Альфа-канал, разделение и размеры не проверены. Следующий E — кнопки и панели, единый стиль A/B/D, пустые поверхности для программного текста, масштабируемые рамки.
