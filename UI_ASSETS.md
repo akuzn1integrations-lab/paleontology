@@ -31,16 +31,16 @@
 | D07 | bone | assets/ui/d/bone.webp | художественно утверждён; техническая подготовка ожидается |
 | D08 | rock | assets/ui/d/rock.webp | художественно утверждён; техническая подготовка ожидается |
 | D09 | selection | assets/ui/d/selection.webp | художественно утверждён; техническая подготовка ожидается |
-| E01 | primary | assets/ui/e/primary.webp | план |
-| E02 | secondary | assets/ui/e/secondary.webp | план |
-| E03 | round | assets/ui/e/round.webp | план |
-| E04 | journal-panel | assets/ui/e/journal-panel.webp | план |
-| E05 | teal-panel | assets/ui/e/teal-panel.webp | план |
-| E06 | paper-card | assets/ui/e/paper-card.webp | план |
-| E07 | modal-frame | assets/ui/e/modal-frame.webp | план |
-| E08 | nav-base | assets/ui/e/nav-base.webp | план |
-| E09 | inventory-slot | assets/ui/e/inventory-slot.webp | план |
-| E10 | separator | assets/ui/e/separator.webp | план |
+| E01 | primary | assets/ui/e/primary.webp | художественно утверждён; техническая подготовка ожидается |
+| E02 | secondary | assets/ui/e/secondary.webp | художественно утверждён; техническая подготовка ожидается |
+| E03 | round | assets/ui/e/round.webp | художественно утверждён; техническая подготовка ожидается |
+| E04 | journal-panel | assets/ui/e/journal-panel.webp | художественно утверждён; техническая подготовка ожидается |
+| E05 | teal-panel | assets/ui/e/teal-panel.webp | художественно утверждён; техническая подготовка ожидается |
+| E06 | paper-card | assets/ui/e/paper-card.webp | художественно утверждён; техническая подготовка ожидается |
+| E07 | modal-frame | assets/ui/e/modal-frame.webp | художественно утверждён; техническая подготовка ожидается |
+| E08 | nav-base | assets/ui/e/nav-base.webp | художественно утверждён; техническая подготовка ожидается |
+| E09 | inventory-slot | assets/ui/e/inventory-slot.webp | художественно утверждён; техническая подготовка ожидается |
+| E10 | separator | assets/ui/e/separator.webp | художественно утверждён; техническая подготовка ожидается |
 | F01 | progress-frame | assets/ui/f/progress-frame.webp | план |
 | F02 | green-fill | assets/ui/f/green-fill.webp | план |
 | F03 | teal-fill | assets/ui/f/teal-fill.webp | план |
@@ -73,3 +73,5 @@
 Набор C утверждён во второй редакции: живописные пейзажные виньетки с небом вместо изометрических диорам. 19/59 художественно утверждены. Геология, прозрачность и размеры требуют проверки; следующий D — маркеры и таблички в едином стиле A/B/C.
 
 Набор D утверждён. Итого 28/59 художественно утверждены. Альфа-канал, разделение и размеры не проверены. Следующий E — кнопки и панели, единый стиль A/B/D, пустые поверхности для программного текста, масштабируемые рамки.
+
+Набор E принят по указанию перейти дальше. Итого 38/59 художественно утверждены; разделение, прозрачность и масштабирование рамок не проверены. Следующий F — индикаторы в едином стиле.
