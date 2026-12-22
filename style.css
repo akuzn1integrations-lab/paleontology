@@ -114,3 +114,9 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
 .brand h2{grid-row:2;align-self:center;margin:0;max-width:100%}
 .brand small{grid-row:3;align-self:start;margin-top:3px;line-height:1.15}
 @media(max-width:760px){.brand{padding-block:8px;min-height:88px}.brand small{font-size:9px;margin-top:2px}}
+
+/* 0.12.2d.6 — keep both title lines inside the ornamental safe area */
+.brand{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding-block:15px;min-height:90px}
+.brand h2{font-size:clamp(16px,1.4vw,21px);line-height:1.15;margin:0}
+.brand small{align-self:center;margin:0;font-size:10px;line-height:1.15;letter-spacing:.06em}
+@media(max-width:760px){.brand{min-height:88px;padding-block:14px;gap:2px}.brand h2{font-size:16px}.brand small{font-size:9px}}
