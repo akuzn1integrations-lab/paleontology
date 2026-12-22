@@ -16,12 +16,12 @@
 | B04 | finds | assets/ui/b/finds.webp | художественно утверждён; техническая подготовка ожидается |
 | B05 | title | assets/ui/b/title.webp | художественно утверждён; техническая подготовка ожидается |
 | B06 | hud-base | assets/ui/b/hud-base.webp | художественно утверждён; техническая подготовка ожидается |
-| C01 | dubki | assets/ui/c/dubki.webp | план |
-| C02 | lysaya-gora | assets/ui/c/lysaya-gora.webp | план |
-| C03 | beloe-ozero | assets/ui/c/beloe-ozero.webp | план |
-| C04 | nizhnyaya-bannovka | assets/ui/c/nizhnyaya-bannovka.webp | план |
-| C05 | shirokiy-buerak | assets/ui/c/shirokiy-buerak.webp | план |
-| C06 | zaplatinovka | assets/ui/c/zaplatinovka.webp | план |
+| C01 | dubki | assets/ui/c/dubki.webp | художественно утверждён; техническая и геологическая проверка ожидается |
+| C02 | lysaya-gora | assets/ui/c/lysaya-gora.webp | художественно утверждён; техническая и геологическая проверка ожидается |
+| C03 | beloe-ozero | assets/ui/c/beloe-ozero.webp | художественно утверждён; техническая и геологическая проверка ожидается |
+| C04 | nizhnyaya-bannovka | assets/ui/c/nizhnyaya-bannovka.webp | художественно утверждён; техническая и геологическая проверка ожидается |
+| C05 | shirokiy-buerak | assets/ui/c/shirokiy-buerak.webp | художественно утверждён; техническая и геологическая проверка ожидается |
+| C06 | zaplatinovka | assets/ui/c/zaplatinovka.webp | художественно утверждён; техническая и геологическая проверка ожидается |
 | D01 | nameplate | assets/ui/d/nameplate.webp | план |
 | D02 | pin-base | assets/ui/d/pin-base.webp | план |
 | D03 | ammonite | assets/ui/d/ammonite.webp | план |
@@ -69,3 +69,5 @@
 Набор A утверждён пользователем как единый художественный эталон. Следующий набор B — HUD, в той же технике. Разделение A на файлы, проверка альфа-канала и размеров ещё не выполнены.
 
 Набор B утверждён пользователем. Итого A+B: 13/59 художественно утверждены, техническая подготовка ожидается. Следующий C: шесть геологических миниатюр, без надписей и рамок, в стиле A/B; геологическая сверка до релиза.
+
+Набор C утверждён во второй редакции: живописные пейзажные виньетки с небом вместо изометрических диорам. 19/59 художественно утверждены. Геология, прозрачность и размеры требуют проверки; следующий D — маркеры и таблички в едином стиле A/B/C.
