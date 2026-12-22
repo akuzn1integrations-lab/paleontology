@@ -41,16 +41,16 @@
 | E08 | nav-base | assets/ui/e/nav-base.webp | художественно утверждён; техническая подготовка ожидается |
 | E09 | inventory-slot | assets/ui/e/inventory-slot.webp | художественно утверждён; техническая подготовка ожидается |
 | E10 | separator | assets/ui/e/separator.webp | художественно утверждён; техническая подготовка ожидается |
-| F01 | progress-frame | assets/ui/f/progress-frame.webp | план |
-| F02 | green-fill | assets/ui/f/green-fill.webp | план |
-| F03 | teal-fill | assets/ui/f/teal-fill.webp | план |
-| F04 | condition | assets/ui/f/condition.webp | план |
-| F05 | time | assets/ui/f/time.webp | план |
-| F06 | xp | assets/ui/f/xp.webp | план |
-| F07 | star | assets/ui/f/star.webp | план |
-| F08 | warning | assets/ui/f/warning.webp | план |
-| F09 | locked | assets/ui/f/locked.webp | план |
-| F10 | complete | assets/ui/f/complete.webp | план |
+| F01 | progress-frame | assets/ui/f/progress-frame.webp | художественно утверждён; техническая подготовка ожидается |
+| F02 | green-fill | assets/ui/f/green-fill.webp | художественно утверждён; техническая подготовка ожидается |
+| F03 | teal-fill | assets/ui/f/teal-fill.webp | художественно утверждён; техническая подготовка ожидается |
+| F04 | condition | assets/ui/f/condition.webp | художественно утверждён; техническая подготовка ожидается |
+| F05 | time | assets/ui/f/time.webp | художественно утверждён; техническая подготовка ожидается |
+| F06 | xp | assets/ui/f/xp.webp | художественно утверждён; техническая подготовка ожидается |
+| F07 | star | assets/ui/f/star.webp | художественно утверждён; техническая подготовка ожидается |
+| F08 | warning | assets/ui/f/warning.webp | художественно утверждён; техническая подготовка ожидается |
+| F09 | locked | assets/ui/f/locked.webp | художественно утверждён; техническая подготовка ожидается |
+| F10 | complete | assets/ui/f/complete.webp | художественно утверждён; техническая подготовка ожидается |
 | G01 | brush | assets/ui/g/brush.webp | план |
 | G02 | pick | assets/ui/g/pick.webp | план |
 | G03 | needle | assets/ui/g/needle.webp | план |
@@ -75,3 +75,5 @@
 Набор D утверждён. Итого 28/59 художественно утверждены. Альфа-канал, разделение и размеры не проверены. Следующий E — кнопки и панели, единый стиль A/B/D, пустые поверхности для программного текста, масштабируемые рамки.
 
 Набор E принят по указанию перейти дальше. Итого 38/59 художественно утверждены; разделение, прозрачность и масштабирование рамок не проверены. Следующий F — индикаторы в едином стиле.
+
+Набор F принят по указанию перейти дальше. 48/59 художественно утверждены. Следующий G — шесть инструментов в стиле A/B/F, без текста и рамок. Техническая подготовка ожидается.
