@@ -108,3 +108,9 @@ nav button:hover:not(:disabled),.painted-atlas .site-hud button:hover:not(:disab
 nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:disabled){filter:brightness(.94)}
 .painted-atlas .site-hud button,.painted-atlas .site-hud button:hover,.painted-atlas .site-hud button:focus-visible,.painted-atlas .site-hud button:active{background:transparent url("assets/ui/e/primary.webp") center/100% 100% no-repeat}
 @media(max-width:760px){nav button,nav button.active{padding:8px 5px 12px;min-height:66px;gap:1px}nav button .ui-art{width:30px;height:30px}nav button[data-v="dig"] .ui-art{width:26px;height:26px}nav button span{font-size:10px}}
+
+/* 0.12.2d.5 — title centered vertically, journal subtitle below */
+.brand{position:relative;display:grid;grid-template-rows:1fr auto 1fr;align-items:center;justify-items:center;gap:0;padding-block:10px}
+.brand h2{grid-row:2;align-self:center;margin:0;max-width:100%}
+.brand small{grid-row:3;align-self:start;margin-top:3px;line-height:1.15}
+@media(max-width:760px){.brand{padding-block:8px;min-height:88px}.brand small{font-size:9px;margin-top:2px}}
