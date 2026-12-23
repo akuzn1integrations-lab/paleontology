@@ -187,3 +187,39 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
  .game-shell nav button span{font-size:11px}
  .game-shell .tools button,.game-shell .dig-controls button{flex:1 1 auto}
 }
+
+/* 0.12.2e.3 — viewport-sized game shell and bottom navigation */
+#game{max-width:none;width:100%;padding:0;min-height:100dvh}
+.game-shell{height:100vh;height:100dvh;min-height:0;border:0;border-radius:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+.game-shell .top{padding:4px 12px;display:block}
+.game-shell .stats{margin:0 auto;max-width:900px;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.game-shell .stat{min-width:0;margin:0;padding:4px 8px}
+.game-shell .stat b{font-size:clamp(14px,1.5vw,20px)}
+.game-shell main{min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px}
+.game-shell nav{margin:0;justify-content:center;padding:5px 8px max(5px,env(safe-area-inset-bottom));border-top:1px solid #c59b62;border-bottom:0}
+.game-shell nav button:not(.atlas-pin){min-height:66px}
+.game-shell nav button .ui-art{width:30px;height:30px}
+.screen-map main{padding:0}
+.screen-map .play-area{height:100%;min-height:0}
+.screen-map #field-status:empty{display:none}
+.screen-map .painted-atlas{height:100%;min-height:0;border:0;border-radius:0;grid-template-columns:minmax(0,1fr) minmax(230px,25%);grid-template-rows:minmax(0,1fr);gap:0}
+.map-viewport{min-width:0;min-height:0;display:grid;place-items:center;container-type:size;background:#d4b77e url("assets/ui/h/paper.webp") repeat}
+.screen-map .painted-atlas .map{width:min(100%,177.777cqh);aspect-ratio:16/9;align-self:center;justify-self:center}
+.screen-map .site-hud{max-height:calc(100% - 16px);overflow:auto}
+.location-picker{display:grid;gap:4px;font-size:12px;color:#e6c68a;margin-bottom:10px}
+.location-picker select{width:100%;min-height:40px;background:#203b3e;color:#fff9ee;border:1px solid #c59b62;border-radius:5px;padding:6px;font:inherit}
+.menu-version{opacity:.65;font-size:10px}
+@media(max-width:760px){
+ .game-shell .top{padding:3px 4px}
+ .game-shell .stat{padding:3px;text-align:center}
+ .game-shell .stat .ui-art{width:22px;height:22px}
+ .game-shell nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;padding-inline:3px}
+ .game-shell nav button:not(.atlas-pin){min-height:58px;border-image-width:6px;border-width:6px;padding:2px 0}
+ .game-shell nav button .ui-art{width:24px;height:24px}
+ .game-shell nav button span{font-size:clamp(8px,2.4vw,11px);overflow-wrap:anywhere}
+ .screen-map .painted-atlas{height:auto;min-height:100%;grid-template-columns:1fr;grid-template-rows:auto auto}
+ .map-viewport{container-type:normal;display:block}
+ .screen-map .painted-atlas .map{width:100%}
+ .screen-map .site-hud{max-height:none;margin:6px}
+ .screen-map .site-landscape{display:none}
+}
