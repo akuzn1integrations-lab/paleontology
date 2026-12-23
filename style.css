@@ -136,3 +136,9 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
 .menu-volume{display:grid;grid-template-columns:1fr auto;text-align:left;gap:8px}
 .menu-volume input{grid-column:1/-1;width:100%;accent-color:#c59b62}
 .menu-panel p{font-size:14px;line-height:1.4}
+
+/* 0.12.2e.1 — dedicated menu art, fixed intrinsic ratio */
+.menu-panel button{box-sizing:border-box;aspect-ratio:4/1;min-height:0;height:auto;padding:0 15%;display:grid;place-items:center;background:transparent url("assets/ui/menu/secondary.svg") center/contain no-repeat;font-size:clamp(14px,3.8vw,19px);line-height:1.15}
+.menu-panel button.menu-primary{background-image:url("assets/ui/menu/primary.svg")}
+.menu-panel button:disabled{opacity:.38;filter:grayscale(.8);cursor:not-allowed;pointer-events:none}
+.menu-panel button:focus-visible{outline-offset:1px;border-radius:12px}
