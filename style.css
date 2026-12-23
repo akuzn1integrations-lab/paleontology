@@ -120,3 +120,19 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
 .brand h2{font-size:clamp(16px,1.4vw,21px);line-height:1.15;margin:0}
 .brand small{align-self:center;margin:0;font-size:10px;line-height:1.15;letter-spacing:.06em}
 @media(max-width:760px){.brand{min-height:88px;padding-block:14px;gap:2px}.brand h2{font-size:16px}.brand small{font-size:9px}}
+
+/* 0.12.2e — main menu */
+.main-menu{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:#d4b77e url("assets/maps/saratov-painted.webp") center/cover no-repeat;position:relative;isolation:isolate}
+.main-menu:before{content:"";position:absolute;inset:0;background:rgba(38,62,67,.32);z-index:-1}
+.menu-panel{box-sizing:border-box;width:min(100%,460px);padding:clamp(24px,5vw,48px);display:grid;gap:14px;text-align:center;color:#fff9ee;background:#263e43 url("assets/ui/h/cloth.webp") center/240px;border:3px double #c59b62;box-shadow:0 12px 40px #172c3099;border-radius:8px}
+.menu-panel header{padding:12px 0 20px;border-bottom:1px solid #c59b62;margin-bottom:8px}
+.menu-panel h1{font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 10px;color:#fff9ee}
+.menu-panel small{letter-spacing:.12em;color:#e6c68a}
+.menu-panel button{width:100%;min-height:58px;padding:14px 24px;background:transparent url("assets/ui/e/secondary.webp") center/100% 100% no-repeat;color:#fff9ee;font-size:18px;text-shadow:0 1px 3px #000;border:0}
+.menu-panel button.menu-primary{background-image:url("assets/ui/e/primary.webp")}
+.menu-panel button:disabled{opacity:.45;cursor:not-allowed}
+.menu-panel button:hover:not(:disabled){filter:brightness(1.15)}
+.menu-panel button:focus-visible,.menu-panel input:focus-visible{outline:2px solid #e6c68a;outline-offset:3px}
+.menu-volume{display:grid;grid-template-columns:1fr auto;text-align:left;gap:8px}
+.menu-volume input{grid-column:1/-1;width:100%;accent-color:#c59b62}
+.menu-panel p{font-size:14px;line-height:1.4}
