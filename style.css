@@ -142,3 +142,48 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
 .menu-panel button.menu-primary{background-image:url("assets/ui/menu/primary.svg")}
 .menu-panel button:disabled{opacity:.38;filter:grayscale(.8);cursor:not-allowed;pointer-events:none}
 .menu-panel button:focus-visible{outline-offset:1px;border-radius:12px}
+
+/* 0.12.2e.2 — content-sized gameplay controls, fixed-size frame corners.
+   Map pins and scene hotspots retain their spatial geometry. */
+.game-shell button:not(.atlas-pin):not(.pin):not(.scene button){
+ --control-frame:url("assets/ui/menu/frame-normal.svg");
+ --control-face:#75492d;
+ box-sizing:border-box;
+ border:12px solid transparent;
+ border-image:var(--control-frame) 24 fill / 12px / 0 stretch;
+ border-radius:0;
+ background:none;
+ color:#fff9ee;
+ text-shadow:0 1px 2px #20150f;
+ box-shadow:none;
+ padding:5px 10px;
+ min-height:48px;
+ max-width:100%;
+ white-space:normal;
+ overflow-wrap:break-word;
+ line-height:1.25;
+}
+.game-shell button:is(.active,.selected,[data-a="travel"],[data-a="reopen"],[data-a="claim"]):not(.atlas-pin):not(.pin):not(.scene button){
+ --control-frame:url("assets/ui/menu/frame-active.svg");
+ outline:none;
+}
+.game-shell button:not(.atlas-pin):not(.pin):not(.scene button):hover:not(:disabled){filter:brightness(1.13)}
+.game-shell button:not(.atlas-pin):not(.pin):not(.scene button):active:not(:disabled){filter:brightness(.92)}
+.game-shell button:not(.atlas-pin):not(.pin):not(.scene button):focus-visible{outline:2px solid #f4d28b;outline-offset:2px}
+.game-shell button:not(.atlas-pin):not(.pin):not(.scene button):disabled{opacity:.42;filter:grayscale(.65);cursor:not-allowed}
+.game-shell nav{flex-wrap:wrap;overflow:visible;align-items:stretch}
+.game-shell nav button:not(.atlas-pin){flex:1 1 110px;max-width:165px;min-width:0;min-height:84px;padding:3px 5px;gap:3px}
+.game-shell nav button .ui-art{width:38px;height:38px;object-fit:contain;flex:none}
+.game-shell nav button span{font-size:12px;overflow-wrap:normal}
+.game-shell .painted-atlas .site-hud button{width:100%;min-height:64px;padding:8px 6px;gap:4px}
+.game-shell .tools button,.game-shell .dig-controls button{flex:0 1 auto;min-width:48px}
+.game-shell button[data-a="zoom"]{min-width:48px;padding:2px 5px}
+.game-shell .card button{width:100%;height:auto}
+.game-shell .scene button{min-height:0}
+@media(max-width:760px){
+ .game-shell nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .game-shell nav button:not(.atlas-pin){width:100%;max-width:none;min-height:70px;padding:2px 4px}
+ .game-shell nav button .ui-art{width:30px;height:30px}
+ .game-shell nav button span{font-size:11px}
+ .game-shell .tools button,.game-shell .dig-controls button{flex:1 1 auto}
+}
