@@ -223,3 +223,22 @@ nav button:active:not(:disabled),.painted-atlas .site-hud button:active:not(:dis
  .screen-map .site-hud{max-height:none;margin:6px}
  .screen-map .site-landscape{display:none}
 }
+
+/* 0.12.2e.4 — portrait layout independent of device width */
+@media (orientation:portrait){
+ .screen-map .painted-atlas{height:100%;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-content:start;background:#263e43 url("assets/ui/h/cloth.webp") repeat}
+ .screen-map .map-viewport{container-type:normal;display:block;min-height:0;background:none}
+ .screen-map .painted-atlas .map{width:100%;height:auto;aspect-ratio:16/9;max-height:none}
+ .screen-map .site-hud{align-self:start;width:auto;max-height:100%;margin:8px;overflow:auto}
+ .screen-map .site-landscape{display:block;float:right;width:clamp(65px,20vw,180px);height:auto;max-height:140px;object-fit:contain;margin:0 0 8px 12px}
+ .screen-map .site-hud small{overflow-wrap:normal}
+ .screen-map .location-picker{max-width:100%}
+ .screen-map .site-hud button{clear:both}
+ .game-shell nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+ .game-shell nav button:not(.atlas-pin){width:100%;max-width:none;min-height:58px;padding:2px 0;border-width:6px;border-image-width:6px}
+ .game-shell nav button span{font-size:clamp(9px,2.2vw,13px);overflow-wrap:anywhere}
+}
+@media (orientation:portrait) and (max-height:700px){
+ .screen-map .painted-atlas{height:auto;min-height:100%;grid-template-rows:auto auto}
+ .screen-map .site-hud{max-height:none}
+}
